@@ -18,5 +18,16 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["**/*.ts", "**/*.tsx"]
+  "include": ["**/*.ts", "**/*.tsx"],
+  // 独自の package.json と型設定を持つ、アプリの外の道具。アプリの設定では解決できない。
+  "exclude": [
+    "node_modules",
+    ".claude",
+    ".codex",
+    ".cursor",
+    ".devcontainer",
+    "scripts/docs-lifecycle",
+    "scripts/generate-agent-adapters.ts",
+    "tools/agent-fleet"
+  ]
 }
